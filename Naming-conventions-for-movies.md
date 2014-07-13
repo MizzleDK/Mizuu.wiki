@@ -47,9 +47,11 @@ You can naturally use the aforementioned naming conventions in conjunction with 
 
 _NOTE: In all cases the file name MUST end with either cd# or part# in order for this to work._
 
-### Separators and meta data
+### Separators, meta data, etc.
 It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.).
 
 Additionally, Mizuu includes logic to deal with various kinds of filename meta data and tags.
 
-You should avoid using special separators and filename meta data if you experience any identification issues.
+Finally, you should avoid using special characters in your filenames (if possible).
+
+If you experience any identification issues while using special separators, filename tags or special characters, please remove it and try again.
