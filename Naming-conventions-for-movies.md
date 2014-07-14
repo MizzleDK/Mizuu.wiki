@@ -45,7 +45,7 @@ You can naturally use the aforementioned naming conventions in conjunction with 
 
 * Avatar (2009) (tt0499549) cd1.mkv
 
-_NOTE: In all cases the file name MUST end with either cd# or part# in order for this to work._
+_NOTE: In all cases the filenames MUST be identical and end with either cd# or part# in order for this to work._
 
 ### Separators, meta data, etc.
 It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.).
