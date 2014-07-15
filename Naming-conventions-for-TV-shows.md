@@ -3,7 +3,7 @@ Mizuu uses the filename (and parent folder name) to identify and recognize your 
 
 The filename is the most important factor when identifying a TV show, however the parent folder name will be used as a priority in a number of cases - see below.
 
-Please note that some of this functionality is not available yet, but will be available in the upcoming release.
+**Please note that some of this functionality is not available yet, but will be available in the upcoming release.**
 
 # Folder structures
 Most people will use a simple folder structure. This typically means that you have a top-level directory as a TV show file source in Mizuu, and keep each of your TV shows in a separate folder in the top-level directory.
