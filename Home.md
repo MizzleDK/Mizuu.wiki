@@ -1,3 +1,13 @@
 Welcome to the Mizuu wiki!
 
 This is very much work in progress and various guides, documentation and other kinds of information will be published here in the future.
+
+## Tutorials and guides
+
+* [Change the default video player](https://github.com/MizzleDK/Mizuu/wiki/Change-the-default-video-player)
+
+## Documentation
+
+* [File types and formats](https://github.com/MizzleDK/Mizuu/wiki/File-types-and-formats)
+* [Naming conventions for movies](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-movies)
+* [Naming conventions for TV shows](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-TV-shows)
