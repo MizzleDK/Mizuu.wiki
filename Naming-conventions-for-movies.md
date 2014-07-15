@@ -1,10 +1,10 @@
-## Prefix
+# Prefix
 Mizuu uses the filename (and parent folder name) to identify and recognize your movies. Therefore it is important that your files are named correctly - preferably according to the conventions listed below.
 
 The filename is the most important factor when identifying a movie - the parent folder name is only used if the filename identification is unsuccessful.
 
-## Naming conventions
-### Simple
+# Naming conventions
+## Simple
 Movie title as the filename.
 
 **Examples:**
@@ -12,7 +12,7 @@ Movie title as the filename.
 * Skyfall.mp4
 * The Great Gatsby.mov
 
-### With release year
+## With release year
 Movie title and release year as the filename. This is recommended in cases where there are multiple versions of a movie.
 
 **Examples:**
@@ -20,7 +20,7 @@ Movie title and release year as the filename. This is recommended in cases where
 * Les Miserables (2012).mkv
 * RoboCop (2014).mov
 
-### With IMDb ID
+## With IMDb ID
 Optionally, you can use the IMDb ID of a movie as the filename or part of the filename. It is generally a good idea to keep the movie title in the filename as a fallback if the movie cannot be identified based on the IMDb ID, but it is not a requirement.
 
 **Examples:**
@@ -28,7 +28,7 @@ Optionally, you can use the IMDb ID of a movie as the filename or part of the fi
 * How to Train Your Dragon 2 (tt1646971).mkv
 * How to Train Your Dragon 2 (2014) (tt1646971).mkv
 
-### Movie parts / stacking
+## Movie parts / stacking
 Mizuu supports movies split into 2 or more parts (up to 9). It automatically merges such movies into a single entry in the library overview. The following two naming conventions are supported:
 
 * Avatar cd1.mkv / Avatar cd2.mkv
@@ -40,7 +40,7 @@ You can naturally use the aforementioned naming conventions in conjunction with 
 
 _NOTE: In all cases the filenames MUST be identical and end with either cd# or part# in order for this to work._
 
-### Separators, meta data, etc.
+## Separators, meta data, etc.
 It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.).
 
 Additionally, Mizuu includes logic to deal with various kinds of filename meta data and tags.
