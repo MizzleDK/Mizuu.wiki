@@ -15,7 +15,7 @@ It's not currently possible to change the location of the data folder.
 * **tvshows-seasons:** For TV show season images.
 * **tvshows-thumbs:** For TV show thumbnail images.
 
-The data folder is deleted automatically if you uninstall the application.
+The contents of the sub-folders are not indexed by Android's built-in media indexer, so it won't appear in your gallery or photos application. Also, the data folder is deleted automatically if you uninstall the application.
 
 ### Required available storage space
 Images are always downloaded in a resolution that best matches the device.
