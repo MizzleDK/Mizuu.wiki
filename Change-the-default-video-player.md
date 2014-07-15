@@ -1,6 +1,5 @@
 ![Default video player](http://mizuu.tv/wp-content/uploads/2012/07/default_video_player.jpg)
 
-# Description
 The Android system allows users to set defaults for various actions, and video playback is one of those actions. Here's how you can set a default video player when playing videos from Mizuu.
 
 ## Step 1
