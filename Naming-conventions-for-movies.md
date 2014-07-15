@@ -1,36 +1,29 @@
-### Prefix
+## Prefix
 Mizuu uses the filename (and parent folder name) to identify and recognize your movies. Therefore it is important that your files are named correctly - preferably according to the conventions listed below.
 
 The filename is the most important factor when identifying a movie - the parent folder name is only used if the filename identification is unsuccessful.
 
-### Naming conventions
-**Simple**
-
+## Naming conventions
+### Simple
 Movie title as the filename.
 
-_Examples:_
+**Examples:**
 * Avatar.mkv
 * Skyfall.mp4
 * The Great Gatsby.mov
 
-***
-
-**With release year**
-
+### With release year
 Movie title and release year as the filename. This is recommended in cases where there are multiple versions of a movie.
 
-_Examples:_
+**Examples:**
 * Footloose (2011).mp4
 * Les Miserables (2012).mkv
 * RoboCop (2014).mov
 
-***
-
-**With IMDb ID**
-
+### With IMDb ID
 Optionally, you can use the IMDb ID of a movie as the filename or part of the filename. It is generally a good idea to keep the movie title in the filename as a fallback if the movie cannot be identified based on the IMDb ID, but it is not a requirement.
 
-_Examples:_
+**Examples:**
 * tt1646971.mp4
 * How to Train Your Dragon 2 (tt1646971).mkv
 * How to Train Your Dragon 2 (2014) (tt1646971).mkv
