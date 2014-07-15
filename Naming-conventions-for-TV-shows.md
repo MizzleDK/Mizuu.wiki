@@ -92,6 +92,13 @@ The separators `(e, x, -, _)` are fully interchangeable and stackable, i.e. _any
 ## Split episodes
 Mizuu does not currently support split episodes.
 
+## Extras or special episodes
+Some TV shows include extras or special episodes. These should be named according to the TV shows special listings on [www.thetvdb.com](http://www.thetvdb.com/). The season number should always be 00.
+
+**Examples:**
+* Chuck S00E01.mkv (according to the show [specials listing](http://www.thetvdb.com/?tab=season&seriesid=80348&seasonid=27984&lid=7))
+* House S00E01.mkv (according to the show [specials listing](http://www.thetvdb.com/?tab=season&seriesid=73255&seasonid=20720&lid=7))
+
 ## Using release year
 Certain TV shows may have the same title, making it hard for Mizuu to identify them correctly. The release year is very useful in situations like this.
 
