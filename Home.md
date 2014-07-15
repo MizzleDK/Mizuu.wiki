@@ -8,6 +8,7 @@ This is very much work in progress and various guides, documentation and other k
 
 ## Documentation
 
+* [Data storage and required space](https://github.com/MizzleDK/Mizuu/wiki/Data-storage-and-required-space)
 * [File types and formats](https://github.com/MizzleDK/Mizuu/wiki/File-types-and-formats)
 * [Naming conventions for movies](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-movies)
 * [Naming conventions for TV shows](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-TV-shows)
