@@ -43,7 +43,7 @@ _NOTE: In all cases the filenames MUST be identical and end with either cd# or p
 ## Separators, meta data, etc.
 It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.).
 
-Additionally, Mizuu includes logic to deal with various kinds of filename meta data and tags.
+Additionally, Mizuu includes logic to deal with various kinds of filename meta data and tags. It is important that such meta data comes after the release year in the filename.
 
 Finally, you should avoid using special characters in your filenames (if possible).
 
