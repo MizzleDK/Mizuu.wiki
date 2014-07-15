@@ -48,12 +48,12 @@ This is the most common scenario and is the recommended way to name your files.
 * anything **1x02**.mkv
 * anything **102**.mkv*
 
-> \* This is supported from three digits and up to 7 digits. Here’s an overview of their meaning (season in bold):
-* **1**02 = season 1, episode 2
-* **01**02 = season 1, episode 2
-* **01**002 = season 1, episode 2
-* **001**002 = season 1, episode 2
-* **0001**002 = season 1, episode 2 (this is primarily used for TV shows with the year as season)
+> \* This is supported from three digits and up to 7 digits. Here’s an overview of their meaning:
+* 102 = season 1, episode 2
+* 0102 = season 1, episode 2
+* 01002 = season 1, episode 2
+* 001002 = season 1, episode 2
+* 0001002 = season 1, episode 2 (this is primarily used for TV shows with the year as season)
 
 ### Without season
 For special cases where you don’t need the inclusion of the season number. Mizuu will treat all files like this as being part of the first season of the given TV show (unless a season folder is present).
@@ -92,7 +92,7 @@ The separators `(e, x, -, _)` are fully interchangeable and stackable, i.e. anyt
 ## Split episodes
 Mizuu does not currently support split episodes.
 
-## Dealing with remakes (TV show release years)
+## Using release year
 ADD THIS.
 
 ## Separators, meta data, etc.
