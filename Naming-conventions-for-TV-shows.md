@@ -87,13 +87,19 @@ You can use this if all episodes are from the same season.
 * anything **1x01x02**.mkv
 * anything **ep01_ep02**.mkv
 
-The separators `(e, x, -, _)` are fully interchangeable and stackable, i.e. anything_1x01_02e03-x-04.mkv is perfectly valid (albeit somewhat odd).
+The separators `(e, x, -, _)` are fully interchangeable and stackable, i.e. _anything_1x01_02e03-x-04.mkv_ is perfectly valid (albeit somewhat odd).
 
 ## Split episodes
 Mizuu does not currently support split episodes.
 
 ## Using release year
-ADD THIS.
+Certain TV shows may have the same title, making it hard for Mizuu to identify them correctly. The release year is very useful in situations like this.
+
+You can add the release year to the parent folder name or include it in the filename of each TV show file in order for Mizuu to use it.
+
+Please note that it's a bad idea to use certain naming conventions when also including a release year in the filename.
+
+In other words, please **don't** end up with filenames like _anything 2008 2010.mkv_. In that case, it's practically impossible to know if 2008 is the release year or the 8th episode of the 20th season.
 
 ## Separators, meta data, etc.
 It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.).
