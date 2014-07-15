@@ -95,7 +95,7 @@ Mizuu does not currently support split episodes.
 ## Using release year
 Certain TV shows may have the same title, making it hard for Mizuu to identify them correctly. The release year is very useful in situations like this.
 
-You can add the release year to the parent folder name or include it in the filename of each TV show file in order for Mizuu to use it:
+You can add the release year to the parent folder name or include it in the filename of each TV show episode file in order for Mizuu to use it:
 
 * Doctor Who **(2005)** _[folder]_
 * Doctor Who **(2005)** S01E01.mkv _[file]_
