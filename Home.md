@@ -10,5 +10,6 @@ This is very much work in progress and various guides, documentation and other k
 
 * [Data storage and required space](https://github.com/MizzleDK/Mizuu/wiki/Data-storage-and-required-space)
 * [File types and formats](https://github.com/MizzleDK/Mizuu/wiki/File-types-and-formats)
+* [Movie and TV show data sources](https://github.com/MizzleDK/Mizuu/wiki/Movie-and-TV-show-data-sources)
 * [Naming conventions for movies](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-movies)
 * [Naming conventions for TV shows](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-TV-shows)
