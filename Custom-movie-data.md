@@ -47,9 +47,9 @@ Backdrop images should have a width / height ratio of 16:9 and the resolution sh
 
 If you are unsure about the resolution, you can use Mizuu's settings as inspiration. Mizuu currently downloads backdrop images in the following three resolutions:
 
-* 780 x 439 pixels
-* 1280 x 720 pixels
-* 1920 x 1080 pixels
+* 780 x 439 pixels _(low-end tablets and phones)_
+* 1280 x 720 pixels _(tablets and high resolution phones)_
+* 1920 x 1080 pixels _(this is only used for high resolution tablets)_
 
 ## Custom movie information
 
