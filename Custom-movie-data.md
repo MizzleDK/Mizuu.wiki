@@ -28,7 +28,7 @@ If you are unsure about the resolution, you can use Mizuu's settings as inspirat
 * 300 x 450 pixels
 * 500 x 750 pixels
 
-Custom cover images are loaded from the source every time they are needed - including from network sources. This may mean that images load slower, so please be aware of that.
+Custom cover images are loaded from the source every time they are needed on screen - including from network sources. This may mean that images load slower, so please be aware of that.
 
 ## Custom backdrop image
 
@@ -53,7 +53,7 @@ If you are unsure about the resolution, you can use Mizuu's settings as inspirat
 * 1280 x 720 pixels _(tablets and high resolution phones)_
 * 1920 x 1080 pixels _(this is only used for high resolution tablets)_
 
-Custom backdrop images are loaded from the source every time they are needed - including from network sources. This may mean that images load slower, so please be aware of that.
+Custom backdrop images are loaded from the source every time they are needed on screen - including from network sources. This may mean that images load slower, so please be aware of that.
 
 ## Custom movie information
 
