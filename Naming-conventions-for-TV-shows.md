@@ -56,7 +56,7 @@ This is the most common scenario and is the recommended way to name your files.
 * 0001002 = season 1, episode 2 (this is primarily used for TV shows with the year as season)
 
 ### Without season
-For special cases where you don’t need the inclusion of the season number. Mizuu will treat all files like this as being part of the first season of the given TV show (unless a season folder is present).
+For special cases where you don’t need the inclusion of the season number. Mizuu will treat all files like this as being part of the first season of the given TV show (season folders will naturally override this).
 
 **Examples:**
 * anything **ep02**.mkv
