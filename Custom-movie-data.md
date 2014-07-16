@@ -93,4 +93,10 @@ If you make any changes to your .nfo files and wanted the changes reflected in M
 
 ## Manually editing existing movie data
 
-Coming...
+You can also edit any existing movie data if you want.
+
+This is particularly useful if you want to change the rating, certification, run time or perhaps fix an error in the title.
+
+Press the **Overflow menu icon** _[three dots]_ and select **Edit movie** from the drop-down menu. You will be taken to an edit screen with fields for all the movie information.
+
+![Manually editing existing movie data](http://mizuu.tv/wp-content/uploads/2014/07/Screenshot_2014-07-16-02-38-30-800x500.png)
