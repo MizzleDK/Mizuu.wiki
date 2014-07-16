@@ -28,6 +28,8 @@ If you are unsure about the resolution, you can use Mizuu's settings as inspirat
 * 300 x 450 pixels
 * 500 x 750 pixels
 
+Custom cover images are loaded from the source every time they are needed - including from network sources. This may mean that images load slower, so please be aware of that.
+
 ## Custom backdrop image
 
 You can use your own backdrop image for movies in Mizuu. This works with any movie - including movies that are automatically identified by Mizuu.
@@ -51,9 +53,43 @@ If you are unsure about the resolution, you can use Mizuu's settings as inspirat
 * 1280 x 720 pixels _(tablets and high resolution phones)_
 * 1920 x 1080 pixels _(this is only used for high resolution tablets)_
 
+Custom backdrop images are loaded from the source every time they are needed - including from network sources. This may mean that images load slower, so please be aware of that.
+
 ## Custom movie information
 
-Coming...
+If you want to use your own movie information, you can create a .nfo file with the contents below.
+
+This file has to be placed in the same folder as the movie file, and make sure that the files have identical names. This means that the .nfo file should be called “Avatar.nfo”, if the movie in question is called “Avatar.mp4″.
+
+**Example of a .nfo file (with comments in parentheses):**
+
+```xml
+<movie>
+ <title>Real Steel</title> (full title, excluding year)
+ <originaltitle>Real Steel</originaltitle> (original title)
+ <set>Real Steel Collection</set> (name of movie collection, if any)
+ <rating>7.6</rating> (i.e. 5.8)
+ <plot>A gritty, white-knuckle, action ride set in the near-future [...].</plot> (movie plot)
+ <runtime>127</runtime> (movie runtime in minutes)
+ <premiered>2011-10-07</premiered> (or <releasedate> in yyyy-mm-dd format or <year> if nothing else is available)
+ <id>tt0433035</id> (IMDb ID including "tt")
+ <tmdbid>39254</tmdbid> (TheMovieDB.org TMDb ID - needed to do cover art / backdrop searches)
+ <genre>Action, Science Fiction, Sport, Drama</genre> (movie genres, separated by comma)
+ <tagline>If you get one shot, make it real.</tagline> (or <outline>) (movie tagline)
+ <certification>PG-13</certification> (or <mpaa>) (movie certification, i.e. PG-13)
+ <trailer>http://www.youtube.com/watch?v=YuuTm1aCkGE</trailer> (YouTube movie trailer link)
+ <actor> (for each actor)
+  <name>Hugh Jackman</actor>
+ </actor>
+ <actor>
+  <name>Dakota Goyo</actor>
+ </actor>
+</movie>
+```
+
+You do not need to include fields without data, i.e. if the movie is not part of a set / collection, there is no need to include the `<set>` field in the .nfo file.
+
+If you make any changes to your .nfo files and wanted the changes reflected in Mizuu, you will have to remove the movie from the library and re-scan the library.
 
 ## Manually editing existing movie data
 
