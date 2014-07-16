@@ -61,7 +61,7 @@ If you want to use your own movie information, you can create a .nfo file with t
 
 This file has to be placed in the same folder as the movie file, and make sure that the files have identical names. This means that the .nfo file should be called “Avatar.nfo”, if the movie in question is called “Avatar.mp4″.
 
-**Example of a .nfo file (with comments in parentheses):**
+**Example of a .nfo file (with alternative fields and comments in parentheses):**
 
 ```xml
 <movie>
