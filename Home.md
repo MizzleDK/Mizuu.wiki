@@ -8,6 +8,7 @@ This is very much work in progress and various guides, documentation and other k
 
 ## Documentation
 
+* [Custom movie data](https://github.com/MizzleDK/Mizuu/wiki/Custom-movie-data)
 * [Data storage and required space](https://github.com/MizzleDK/Mizuu/wiki/Data-storage-and-required-space)
 * [File types and formats](https://github.com/MizzleDK/Mizuu/wiki/File-types-and-formats)
 * [Movie and TV show data sources](https://github.com/MizzleDK/Mizuu/wiki/Movie-and-TV-show-data-sources)
