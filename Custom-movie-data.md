@@ -100,3 +100,5 @@ This is particularly useful if you want to change the rating, certification, run
 Press the **Overflow menu icon** _[three dots]_ and select **Edit movie** from the drop-down menu. You will be taken to an edit screen with fields for all the movie information.
 
 ![Manually editing existing movie data](http://mizuu.tv/wp-content/uploads/2014/07/Screenshot_2014-07-16-02-38-30-800x500.png)
+
+Please note that any changes you make will be lost if you manually re-identify the movie or clear the library and run a library update.
