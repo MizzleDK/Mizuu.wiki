@@ -116,12 +116,12 @@ Mizuu supports the following season folder naming conventions:
 
 * **Season ##** anything _(folder name has to start with this)_
 * **S##** anything _(folder name has to start with this)_
-* **##** (folder name has to be digits only, 4 max)
+* **##** _(folder name has to be digits only, 4 max)_
 
 A season folder is used to identify individual episodes within the folder. This means that the season folder will override whatever season number is in the filename of the files within the folder. The application does not fallback to the filename season number if it fails to identify the individual files based on the season folder name, so make sure it's correct!
 
 ## Separators, meta data, etc.
-It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.).
+It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.). This is valid for filenames and folder names.
 
 Additionally, Mizuu includes logic to deal with various kinds of filename meta data and tags.
 
