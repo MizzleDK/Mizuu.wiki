@@ -32,7 +32,7 @@ TV shows [top-level directory]
 	|		|—— Files
 ```
 
-In the above example, Mizuu will attempt to identify the TV show based on the parent folder name, just like the example above. Additionally, the season folders are used to identify individual episodes within the folder. This means that the season folder will override whatever season number is in the filename of the files within the folder. The application does not fallback to the filename season number if it fails to identify the individual files based on the season folder name.
+In the above example, Mizuu will attempt to identify the TV show based on the parent folder name, just like the example above. Additionally, it uses season folders, which you can read about [right here](#season-folders).
 
 # Naming conventions
 ## Single episode files
@@ -110,6 +110,15 @@ You can add the release year to the parent folder name or include it in the file
 Please note that it's a bad idea to use certain naming conventions when also including a release year in the filename.
 
 In other words, please **don't** end up with filenames like _anything 2008 2010.mkv_. In that case, it's practically impossible to know if 2008 is the release year or the 8th episode of the 20th season.
+
+## Season folders
+Mizuu supports the following season folder naming conventions:
+
+* **Season ##** anything _(folder name has to start with this)_
+* **S##** anything _(folder name has to start with this)_
+* **##** (folder name has to be digits only, 4 max)
+
+A season folder is used to identify individual episodes within the folder. This means that the season folder will override whatever season number is in the filename of the files within the folder. The application does not fallback to the filename season number if it fails to identify the individual files based on the season folder name, so make sure it's correct!
 
 ## Separators, meta data, etc.
 It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.).
