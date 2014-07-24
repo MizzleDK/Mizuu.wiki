@@ -104,8 +104,8 @@ Certain TV shows may have the same title, making it hard for Mizuu to identify t
 
 You can add the release year to the parent folder name or include it in the filename of each TV show episode file in order for Mizuu to use it:
 
-* Doctor Who **(2005)** _[folder]_
-* Doctor Who **(2005)** S01E01.mkv _[file]_
+* Doctor Who (**2005**) _[folder]_
+* Doctor Who (**2005**) S01E01.mkv _[file]_
 
 Please note that it's a bad idea to use certain naming conventions when also including a release year in the filename.
 
@@ -126,10 +126,10 @@ Optionally, you can use the IMDb ID of a TV show as the show folder name or part
 You can also use IMDb ID's in episode filenames. It is recommended to put the IMDb ID after season and episode information.
 
 **Examples:**
-* The Big Bang Theory **(tt0898266)** _[folder]_
+* The Big Bang Theory (**tt0898266**) _[folder]_
 * **tt0898266** _[folder]_
-* The Big Bang Theory S01E01.mkv **(tt0898266)** _[file]_
-* S01E01.mkv **(tt0898266)** _[file]_
+* The Big Bang Theory S01E01.mkv (**tt0898266**) _[file]_
+* S01E01.mkv (**tt0898266**) _[file]_
 
 ## Separators, meta data, etc.
 It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.). This is valid for filenames and folder names.
