@@ -136,6 +136,6 @@ It is recommended to use space as a separator, but Mizuu does include some logic
 
 Additionally, Mizuu includes logic to deal with various kinds of filename meta data and tags.
 
-Finally, you should avoid using special characters in your filenames (if possible).
+Finally, you should avoid using special characters in your filenames and folder names (if possible).
 
 If you experience any identification issues while using special separators, filename tags or special characters, please remove it and try again.
