@@ -120,6 +120,17 @@ Mizuu supports the following season folder naming conventions:
 
 A season folder is used to identify individual episodes within the folder. This means that the season folder will override whatever season number is in the filename of the files within the folder. The application does not fallback to the filename season number if it fails to identify the individual files based on the season folder name, so make sure it's correct!
 
+## Using IMDb ID
+Optionally, you can use the IMDb ID of a TV show as the show folder name or part of the show folder name. It is generally a good idea to keep the show title in the folder name as a fallback if the show cannot be identified based on the IMDb ID, but it is not a requirement.
+
+You can also use IMDb ID's in episode filenames. It is recommended to put the IMDb ID after season and episode information.
+
+**Examples:**
+* The Big Bang Theory **(tt0898266)** _[folder]_
+* **tt0898266** _[folder]_
+* The Big Bang Theory S01E01.mkv **(tt0898266)** _[file]_
+* S01E01.mkv **(tt0898266)** _[file]_
+
 ## Separators, meta data, etc.
 It is recommended to use space as a separator, but Mizuu does include some logic to deal with other kinds of separators, i.e. hyphens (-), underscores (_) and dots (.). This is valid for filenames and folder names.
 
