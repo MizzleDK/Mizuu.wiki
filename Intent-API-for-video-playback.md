@@ -74,3 +74,13 @@ This simple example will show you gow to get the rating of a video through Inten
 Intent intent = getIntent();
 Double rating = intent.getDoubleExtra("rating", 0.0); // Fallback to 0.0 if nothing is found
 ```
+
+## Applications making use of Mizuu's extra data
+
+The following listed applications make use of some or all of the extra metadata provided by Mizuu's Intent API:
+
+* [BubbleUPnP](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp)
+* [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.pro) (ad-supported and pro)
+* [VLC for Android (beta)](https://play.google.com/store/apps/details?id=org.videolan.vlc.betav7neon)
+
+Is your application missing? Feel free to add it!
