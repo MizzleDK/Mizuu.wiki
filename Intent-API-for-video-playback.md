@@ -75,7 +75,7 @@ Intent intent = getIntent();
 Double rating = intent.getDoubleExtra("rating", 0.0); // Fallback to 0.0 if nothing is found
 ```
 
-## Applications making use of Mizuu's extra data
+## Video players using data from Mizuu
 
 The following listed applications make use of some or all of the extra metadata provided by Mizuu's Intent API:
 
