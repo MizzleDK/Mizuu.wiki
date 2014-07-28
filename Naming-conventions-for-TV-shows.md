@@ -117,6 +117,7 @@ Mizuu supports the following season folder naming conventions:
 * **Season ##** anything _(folder name has to start with this)_
 * **S##** anything _(folder name has to start with this)_
 * **##** _(folder name has to be digits only, 4 max)_
+* **Special**, **Specials**, **Special episode**, **Special episodes**, **Extra**, or **Extras** _(folder name can only contain this)
 
 A season folder is used to identify individual episodes within the folder. This means that the season folder will override whatever season number is in the filename of the files within the folder. The application does not fallback to the filename season number if it fails to identify the individual files based on the season folder name, so make sure it's correct!
 
