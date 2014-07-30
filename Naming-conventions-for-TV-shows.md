@@ -34,6 +34,8 @@ TV shows [top-level directory]
 
 In the above example, Mizuu will attempt to identify the TV show based on the parent folder name, just like the example above. Additionally, it uses season folders, which you can read about [right here](#season-folders).
 
+It is **bad practice** to keep episode files from different TV shows in the same folder. You should always use separate TV show folders for each TV show, otherwise you will likely run into strange problems.
+
 # Naming conventions
 ## Single episode files
 Used for TV show files that only contain a single episode. All examples will be read as season 1, episode 2.
