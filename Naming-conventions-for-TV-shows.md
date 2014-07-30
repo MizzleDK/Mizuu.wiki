@@ -87,7 +87,7 @@ You can use this if all episodes are from the same season.
 * anything **1x01x02**.mkv
 * anything **ep01_ep02**.mkv
 
-The separators `(e, x, -, _)` are fully interchangeable and stackable, i.e. _anything_1x01_02e03-x-04.mkv_ is perfectly valid (albeit somewhat odd).
+The separators `(e, x, -, _)` are fully interchangeable, but cannot be stacked, i.e. _anything_1x01_02e03-04x05.mkv_ is perfectly valid (albeit somewhat odd).
 
 ## Split episodes
 Mizuu does not currently support split episodes.
