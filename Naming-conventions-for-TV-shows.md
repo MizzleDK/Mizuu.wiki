@@ -66,8 +66,8 @@ For special cases where you don’t need the inclusion of the season number. Miz
 * anything **episode 02**.mkv
 * anything **pt-02**.mkv
 * anything **part02**.mkv
-* **02** anything.mkv _(has to begin with this)_
-* **02**.mkv _(has to begin with this)_
+* **002** anything.mkv _(has to begin with this for episode numbers with three digits)_
+* anything **02**.mkv _(anywhere in the filename for episode numbers equal to or less than two digits)_
 
 ## Multi-episode files
 Used for TV show files that contain one or more episodes. All examples will be read as season 1 and (up to) episodes 1 through 3.
