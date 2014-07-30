@@ -46,6 +46,8 @@ This is the most common scenario and is the recommended way to name your files.
 * anything **s01.e02**.mkv
 * anything **s01_e02**.mkv
 * anything **1x02**.mkv
+* anything **season-1_episode 2**.mkv
+* **1e01** anything.mkv _(has to begin with this)_
 * anything **102**.mkv*
 
 > \* This is supported from three digits and up to 7 digits. Here’s an overview of their meaning:
@@ -61,8 +63,11 @@ For special cases where you don’t need the inclusion of the season number. Miz
 **Examples:**
 * anything **ep02**.mkv
 * anything **ep_02**.mkv
-* anything **02**.mkv
-* **02**.mkv
+* anything **episode 02**.mkv
+* anything **pt-02**.mkv
+* anything **part02**.mkv
+* **02** anything.mkv _(has to begin with this)_
+* **02**.mkv _(has to begin with this)_
 
 ## Multi-episode files
 Used for TV show files that contain one or more episodes. All examples will be read as season 1 and (up to) episodes 1 through 3.
@@ -76,6 +81,9 @@ You can use this if the season varies with each episode. Once Mizuu detects a kn
 * anything_**s01e01**_**s01e02**_**s01_e03**.mkv
 * anything **1x01 1x02**.mkv
 * anything **ep01 ep02**.mkv
+* anything **episode01 episode02**.mkv
+* anything **pt01 pt2**.mkv
+* anything **part01 part2**.mkv
 * ~~anything s01e01 1x02.mkv~~ _(not valid)_
 
 ### Short format
@@ -85,7 +93,7 @@ You can use this if all episodes are from the same season.
 * anything **s01e01e02**.mkv
 * anything **s01e01-02-03**.mkv
 * anything **1x01x02**.mkv
-* anything **ep01_ep02**.mkv
+* anything **ep01_02**.mkv
 
 The separators `(e, x, -, _)` are fully interchangeable, but cannot be stacked, i.e. _anything_1x01_02e03-04x05.mkv_ is perfectly valid (albeit somewhat odd).
 
