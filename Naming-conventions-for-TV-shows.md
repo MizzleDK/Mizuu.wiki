@@ -105,7 +105,7 @@ Some TV shows include extras or special episodes. These should be named accordin
 
 **Examples:**
 * Chuck S00E01.mkv (according to the show [specials listing](http://www.thetvdb.com/?tab=season&seriesid=80348&seasonid=27984&lid=7))
-* House S00E01.mkv (according to the show [specials listing](http://www.thetvdb.com/?tab=season&seriesid=73255&seasonid=20720&lid=7))
+* House 00x01.mkv (according to the show [specials listing](http://www.thetvdb.com/?tab=season&seriesid=73255&seasonid=20720&lid=7))
 
 ## Using release year
 Certain TV shows may have the same title, making it hard for Mizuu to identify them correctly. The release year is very useful in situations like this.
@@ -114,6 +114,7 @@ You can add the release year to the parent folder name or include it in the file
 
 * Doctor Who (**2005**) _[folder]_
 * Doctor Who (**2005**) S01E01.mkv _[file]_
+* Doctor Who S01E01 (**2005**).mkv _[file]_
 
 Please note that it's a bad idea to use certain naming conventions when also including a release year in the filename.
 
@@ -125,7 +126,9 @@ Mizuu supports the following season folder naming conventions:
 * **Season ##** anything _(folder name has to start with this)_
 * **S##** anything _(folder name has to start with this)_
 * **##** _(folder name has to be digits only, 4 max)_
-* **Special**, **Specials**, **Special episode**, **Special episodes**, **Extra**, or **Extras** _(folder name can only contain this)
+* **Special** or **Specials** _(folder name can only contain this)
+* **Special episode** or **Special episodes** _(folder name can only contain this)
+* **Extra** or **Extras** _(folder name can only contain this)
 
 A season folder is used to identify individual episodes within the folder. This means that the season folder will override whatever season number is in the filename of the files within the folder. The application does not fallback to the filename season number if it fails to identify the individual files based on the season folder name, so make sure it's correct!
 
