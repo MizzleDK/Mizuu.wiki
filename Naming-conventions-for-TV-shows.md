@@ -112,7 +112,7 @@ Some TV shows include extras or special episodes. These should be named accordin
 ## Using release year
 Certain TV shows may have the same title, making it hard for Mizuu to identify them correctly. The release year is very useful in situations like this.
 
-You can add the release year to the parent folder name or include it in the filename of each TV show episode file in order for Mizuu to use it:
+You can add the release year to the parent folder name or include it in the filename of _each TV show episode file_ in order for Mizuu to use it:
 
 * Doctor Who (**2005**) _[folder]_
 * Doctor Who (**2005**) S01E01.mkv _[file]_
@@ -137,7 +137,7 @@ A season folder is used to identify individual episodes within the folder. This 
 ## Using IMDb ID
 Optionally, you can use the IMDb ID of a TV show as the show folder name or part of the show folder name. It is generally a good idea to keep the show title in the folder name as a fallback if the show cannot be identified based on the IMDb ID, but it is not a requirement.
 
-You can also use IMDb ID's in episode filenames. It is recommended to put the IMDb ID after season and episode information.
+You can also use IMDb ID's in episode filenames, although you have to include it in every filename for a given TV show. It is recommended to put the IMDb ID after season and episode information.
 
 **Examples:**
 * The Big Bang Theory (**tt0898266**) _[folder]_
