@@ -79,10 +79,10 @@ This file has to be placed in the same folder as the movie file, and make sure t
  <certification>PG-13</certification> (or <mpaa>) (movie certification, i.e. PG-13)
  <trailer>http://www.youtube.com/watch?v=YuuTm1aCkGE</trailer> (YouTube movie trailer link)
  <actor> (for each actor)
-  <name>Hugh Jackman</actor>
+  <name>Hugh Jackman</name>
  </actor>
  <actor>
-  <name>Dakota Goyo</actor>
+  <name>Dakota Goyo</name>
  </actor>
 </movie>
 ```
