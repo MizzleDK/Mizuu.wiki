@@ -6,7 +6,7 @@ You can use various custom search queries in Mizuu to perform various searches. 
 
 * **missing_genres**
 
-    _Searches for titles without genres - useful if you want to add genres to all your titles. Works for movies._
+    _Searches for titles without genres - useful if you want to add genres to all your titles. Works for movies, and will be added for TV shows when it's possible to edit them._
 
 * **multiple_versions**
 
