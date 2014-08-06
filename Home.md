@@ -5,6 +5,7 @@ This is very much work in progress and various guides, documentation and other k
 ## Tutorials and guides
 
 * [Change the default video player](https://github.com/MizzleDK/Mizuu/wiki/Change-the-default-video-player)
+* [Custom search queries](https://github.com/MizzleDK/Mizuu/wiki/Custom-search-queries)
 
 ## Documentation
 
