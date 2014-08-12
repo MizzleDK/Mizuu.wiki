@@ -48,7 +48,7 @@ When you have navigated to the folder you want to add, simply press the "Add fol
 
 **Step #6**
 
-When you've successfully added your file source, you'll be taken back to the overview of file sources. Once satisfied with your file sources, press the _Back _button.
+When you've successfully added your file source, you'll be taken back to the overview of file sources. Once satisfied with your file sources, press the _Back_ button.
 
 ![Step #6](http://i.imgur.com/i9D30LR.png)
 
