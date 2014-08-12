@@ -40,7 +40,9 @@ _NOTE: If you select content on a SMB or DLNA/UPnP network share, you will have 
 
 **Step #5**
 
-A file browser will appear and you will be able to browse to the folder you want to add. When you're viewing the content of the folder you want to add, simply press the "Add folder as file source" menu option.
+A file browser will appear and you will be able to browse to the folder you want to add. You can navigate up the file system by pressing the Back button.
+
+When you have navigated to the folder you want to add, simply press the "Add folder as file source" menu option.
 
 ![Step #5](http://i.imgur.com/FTLxEmF.png)
 
