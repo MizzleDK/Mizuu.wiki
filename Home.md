@@ -4,6 +4,7 @@ This is very much work in progress and various guides, documentation and other k
 
 ## Tutorials and guides
 
+* [Adding movie and TV show content](https://github.com/MizzleDK/Mizuu/wiki/Adding-movie-and-TV-show-content-in-Mizuu)
 * [Change the default video player](https://github.com/MizzleDK/Mizuu/wiki/Change-the-default-video-player)
 * [Custom search queries](https://github.com/MizzleDK/Mizuu/wiki/Custom-search-queries)
 
