@@ -137,7 +137,7 @@ A season folder is used to identify individual episodes within the folder. This 
 ## Using IMDb ID
 Optionally, you can use the IMDb ID of a TV show as the show folder name or part of the show folder name. It is generally a good idea to keep the show title in the folder name as a fallback if the show cannot be identified based on the IMDb ID, but it is not a requirement.
 
-You can also use IMDb ID's in episode filenames, although you have to include it in every filename for a given TV show. It is recommended to put the IMDb ID after season and episode information.
+You can also use IMDb ID's in episode filenames, although you have to include it in every filename for a given TV show. It is recommended to put the IMDb ID after season and episode information. It's important to note that the filenames must include the IMDb ID of the TV show and not that of each individual TV show episode.
 
 **Examples:**
 * The Big Bang Theory (**tt0898266**) _[folder]_
