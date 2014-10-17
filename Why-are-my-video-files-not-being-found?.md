@@ -29,7 +29,11 @@ Examples of this would be perfectly valid titles like "Sex Tape (2014)" or "Hanc
 My apologies on having to add the adult filter, but sadly that's the only way to comply with Google's content policies.
 
 ## Incorrect use of filename conventions
-Coming soon...
+Mizuu expects certain filename conventions when identifying movies and TV shows. If these expectations aren't met, it won't be able to identify the video files correctly, and you may end up with content that's identified incorrectly or unidentified content.
+
+Please see the links below for an overview of filename conventions:
+* [Movies](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-movies)
+- [TV shows](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-TV-shows)
 
 ## Unidentifiable content
 Coming soon...
