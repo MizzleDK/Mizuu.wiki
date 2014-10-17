@@ -36,4 +36,4 @@ Please see the links below for an overview of filename conventions:
 - [TV shows](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-TV-shows)
 
 ## Unidentifiable content
-Coming soon...
+If Mizuu finds a video file that cannot be matched against any movie or TV show in the respective databases, the video file will be added as an unidentified file. You won't be able to play unidentified video files, but you are able to manually override the identification.
