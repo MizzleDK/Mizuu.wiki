@@ -11,10 +11,10 @@ This file size limitation can be disabled completely or altered to a higher thre
 Mizuu only looks for certain file formats and any unrecognized file formats are ignored. You can find a complete list of supported file formats [here](https://github.com/MizzleDK/Mizuu/wiki/File-types-and-formats#recognized-file-types).
 
 ## Ignored filename tags
-Coming soon...
+Mizuu can be set up to ignore user-defined "tags" in filenames. If you spot certain patterns emerge in how Mizuu deals with filenames, it might be worth checking if you've entered any "ignore tags" by mistake.
 
 ## Sub-folder searching
-Coming soon...
+Mizuu searches sub-folders of selected file source folders by default, but this can be disabled. If disabled, Mizuu will likely miss a lot of your video files.
 
 ## Previously removed files
 Coming soon...
