@@ -17,7 +17,9 @@ Mizuu can be set up to ignore user-defined "tags" in filenames. If you spot cert
 Mizuu searches sub-folders of selected file source folders by default, but this can be disabled. If disabled, Mizuu will likely miss a lot of your video files.
 
 ## Previously removed files
-Coming soon...
+In some cases, it might be useful to let Mizuu keep track of files you've previously removed from your library. This is useful for when you don't want files to be re-added when the library update runs.
+
+If you've set up Mizuu to keep track of previously removed files, you might want to check out the list of removed files - and make sure that your missing video files aren't on it.
 
 ## Adult filter
 Coming soon...
