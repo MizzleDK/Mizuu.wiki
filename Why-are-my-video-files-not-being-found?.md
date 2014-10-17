@@ -22,7 +22,11 @@ In some cases, it might be useful to let Mizuu keep track of files you've previo
 If you've set up Mizuu to keep track of previously removed files, you might want to check out the list of removed files - and make sure that your missing video files aren't on it.
 
 ## Adult filter
-Coming soon...
+Mizuu attempts not to match your video files with any adult content, and it additionally filters video content based on the title in order to comply with Google Play content policies. This means that some titles might not get identified correctly because the adult filter "catches" it.
+
+Examples of this would be perfectly valid titles like "Sex Tape (2014)" or "Hancock (2008). Both would not be able to get identified by default due to the adult filter, so if Mizuu fails to identify those files, please disable the adult filter and try again.
+
+My apologies on having to add the adult filter, but sadly that's the only way to comply with Google's content policies.
 
 ## Incorrect use of filename conventions
 Coming soon...
