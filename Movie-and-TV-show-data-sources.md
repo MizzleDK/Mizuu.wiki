@@ -8,6 +8,7 @@ Mizuu gets its data from a variety of free online web services. Here’s an over
 ### TV shows
 
 * [The TV Database (TheTVDb)](http://thetvdb.com/)
+* [The Movie Database (TMDb)](http://www.themoviedb.org/)
 * [TVRage.com](http://www.tvrage.com/)
 * [Wikipedia.org](http://www.wikipedia.org/)
 * [The OMDb API](http://www.omdbapi.com/)
