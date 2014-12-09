@@ -125,10 +125,10 @@ In other words, please **don't** end up with filenames like _anything 2008 2010.
 ## Different versions
 Some TV shows have multiple versions, i.e. a UK version and a US version. If you want to improve the chances of getting a correct match, you should include the country code in the parent folder name. For example:
 
-* The Office UK/Season 01/The Office S01E01.mkv
-* The Office US/Season 01/The Office S01E01.mkv
+* The Office **UK**/Season 01/The Office S01E01.mkv
+* The Office **US**/Season 01/The Office S01E01.mkv
 
-Note that Mizuu will ignore the country code if it's contained within parenthesis.
+You only need to add it for the TV show parent folder - nothing else. Note that Mizuu will ignore the country code if it's contained within parenthesis.
 
 ## Season folders
 Mizuu supports the following season folder naming conventions:
