@@ -122,6 +122,14 @@ Please note that it's a bad idea to use certain naming conventions when also inc
 
 In other words, please **don't** end up with filenames like _anything 2008 2010.mkv_. In that case, it's practically impossible to know if 2008 is the release year or the 8th episode of the 20th season.
 
+## Different versions
+Some TV shows have multiple versions, i.e. a UK version and a US version. If you want to improve the chances of getting a correct match, you should include the country code in the parent folder name. For example:
+
+* The Office UK/Season 01/The Office S01E01.mkv
+* The Office US/Season 01/The Office S01E01.mkv
+
+Note that Mizuu will ignore the country code if it's contained within parenthesis.
+
 ## Season folders
 Mizuu supports the following season folder naming conventions:
 
