@@ -35,5 +35,7 @@ Please see the links below for an overview of filename conventions:
 * [Movies](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-movies)
 - [TV shows](https://github.com/MizzleDK/Mizuu/wiki/Naming-conventions-for-TV-shows)
 
+If a file cannot be identified based on its filename, Mizuu attempts to identify it based on the parent folder name. If you have many incorrectly named files in the same folder, you'll usually end up with a single movie that has a lot of files mapped to it.
+
 ## Unidentifiable content
 If Mizuu finds a video file that cannot be matched against any movie or TV show in the respective databases, the video file will be added as an unidentified file. You won't be able to play unidentified video files, but you are able to manually override the identification.
